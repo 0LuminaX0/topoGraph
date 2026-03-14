@@ -3,3 +3,4 @@
 .env
 __pycache__
 k12_gnn/
+names.txt

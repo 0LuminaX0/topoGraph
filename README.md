@@ -1,6 +1,4 @@
-# K12-GNN: E(n)-Equivariant Graph Neural Network for Neighborly Polyhedra Realization
-
-## Overview
+# **GEODE:** **G**raph-**E**quivariant **O**ptimizer with **D**ihedral **E**dges for Neighborly Polyhedra
 
 This project implements an EGNN-based approach to the open problem of finding a geometric realization of the K12 neighborly polyhedron in ℝ³. The system reformulates the combinatorial geometry problem as a differentiable optimization task on a face graph, enabling gradient-based search through the space of polyhedral configurations.
 
